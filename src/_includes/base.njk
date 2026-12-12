@@ -32,7 +32,7 @@
 <header>
 <a class="logo" href="/"><img src="/images/logo.png" alt="Desi Foods" width="144" height="96"></a>
 <div class="tools">{% for l in [["ur","اردو"],["ro","Roman"],["en","English"]] %}<button type="button" data-set="{{ l[0] }}">{{ l[1] }}</button>{% endfor %}<button type="button" id="snd" aria-label="Awaaz on ya off">🔊</button></div>
-<nav>{% for l in [["/","Home","ہوم","Home"],["/menu/","Menu","مینو","Menu"],["/fb-area/","F.B Area","ایف بی ایریا","F.B Area"],["/north-nazimabad/","North","نارتھ ناظم آباد","North"],["/blog/","Blog","بلاگ","Blog"],["/videos/","Videos","ویڈیوز","Videos"],["/contact/","Contact","رابطہ","Contact"]] %}<a href="{{ l[0] }}"{% if page.url == l[0] %} aria-current="page"{% endif %}>{{ m.t(l[1], l[2], l[3]) }}</a>{% endfor %}</nav>
+<nav>{% for l in [["/","Home","ہوم","Home"],["/delivery/","Online Order","آن لائن آرڈر","Order online"],["/menu/","Menu","مینو","Menu"],["/fb-area/","F.B Area","ایف بی ایریا","F.B Area"],["/north-nazimabad/","North","نارتھ ناظم آباد","North"],["/blog/","Blog","بلاگ","Blog"],["/videos/","Videos","ویڈیوز","Videos"],["/contact/","Contact","رابطہ","Contact"]] %}<a href="{{ l[0] }}"{% if page.url == l[0] %} aria-current="page"{% endif %}>{{ m.t(l[1], l[2], l[3]) }}</a>{% endfor %}</nav>
 </header>
 <main>{{ content | safe }}</main>
 <footer>
@@ -40,6 +40,6 @@
 {% for b in branches.list %}<p>{{ b.name }}: {{ b.street }}, Karachi · <a href="tel:{{ b.phone | tel }}">{{ b.phone }}</a></p>{% endfor %}
 <p>{% for k in ["facebook","instagram","tiktok","youtube"] %}{% if site[k] %}<a href="{{ site[k] }}" rel="noopener">{{ k | capitalize }}</a> {% endif %}{% endfor %}</p>
 </footer>
-<div class="bar"><a href="tel:{{ site.delivery | tel }}">📞 {{ site.delivery }}</a><a href="https://wa.me/{{ site.delivery | tel | replace('+','') }}">WhatsApp</a></div>
+<div class="bar"><a href="/delivery/">🛵 {{ m.t("Online Order","آن لائن آرڈر","Order online") }}</a><a href="tel:{{ site.delivery | tel }}">📞 {{ site.delivery }}</a><a href="https://wa.me/{{ site.delivery | tel | replace('+','') }}">WhatsApp</a></div>
 </body>
 </html>
