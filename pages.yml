@@ -1,0 +1,129 @@
+media:
+  input: src/images
+  output: /images
+content:
+  - name: posts
+    label: Blog posts
+    type: collection
+    path: src/posts
+    filename: "{year}-{month}-{day}-{fields.title}.md"
+    view:
+      fields: [title, date]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: description, label: "Chhoti summary (Google par nazar aati hai)", type: text, required: true }
+      - { name: date, label: Tareekh, type: date, required: true }
+      - { name: image, label: Photo, type: image }
+      - { name: video, label: "YouTube link (optional)", type: string }
+      - { name: body, label: Post, type: rich-text }
+  - name: videos
+    label: Videos
+    type: file
+    path: src/_data/videos.json
+    format: json
+    fields:
+      - name: list
+        label: Videos
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - { name: url, label: "YouTube link", type: string, required: true }
+  - name: menu_north
+    label: "Menu North Nazimabad"
+    type: file
+    path: src/_data/menu_north.json
+    format: json
+    fields:
+      - name: categories
+        label: Categories
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Category, type: string }
+          - { name: ur, label: "Urdu naam", type: string }
+          - name: items
+            label: Items
+            type: object
+            list: true
+            fields:
+              - { name: name, label: Item, type: string }
+              - { name: ur, label: "Urdu naam", type: string }
+              - { name: price, label: Rate, type: string }
+              - { name: theme, label: "Rang (dumba, chicken, mutton, beef, prawn, camel, bbq, naan, drink, sweet)", type: string }
+              - { name: video, label: "Short video ka link", type: string }
+  - name: menu_fb
+    label: "Menu F.B Area"
+    type: file
+    path: src/_data/menu_fb.json
+    format: json
+    fields:
+      - name: categories
+        label: Categories
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Category, type: string }
+          - { name: ur, label: "Urdu naam", type: string }
+          - name: items
+            label: Items
+            type: object
+            list: true
+            fields:
+              - { name: name, label: Item, type: string }
+              - { name: ur, label: "Urdu naam", type: string }
+              - { name: price, label: Rate, type: string }
+              - { name: theme, label: "Rang (dumba, chicken, mutton, beef, prawn, camel, bbq, naan, drink, sweet)", type: string }
+              - { name: video, label: "Short video ka link", type: string }
+  - name: platters
+    label: Platters (North)
+    type: file
+    path: src/_data/platters.json
+    format: json
+    fields:
+      - name: list
+        label: Platters
+        type: object
+        list: true
+        fields:
+          - { name: name, type: string }
+          - { name: items, label: "Items (comma se alag)", type: text }
+          - { name: price, label: Rate, type: string }
+  - name: branches
+    label: Branches
+    type: file
+    path: src/_data/branches.json
+    format: json
+    fields:
+      - name: list
+        label: Branches
+        type: object
+        list: true
+        fields:
+          - { name: slug, label: "Page link (na badlein)", type: string, readonly: true }
+          - { name: name, type: string }
+          - { name: street, label: Address, type: string }
+          - { name: near, label: "Qareebi jagah", type: string }
+          - { name: phone, type: string }
+          - { name: opens, label: "Khulne ka waqt (12:00)", type: string }
+          - { name: closes, label: "Band hone ka waqt (01:00)", type: string }
+          - { name: hoursText, label: "Timing (likhi hui)", type: string }
+          - { name: map, label: "Google Maps link", type: string }
+          - { name: menu, label: "Menu code (na badlein)", type: string, readonly: true }
+  - name: site
+    label: Settings (links)
+    type: file
+    path: src/_data/site.json
+    format: json
+    fields:
+      - { name: name, type: string, readonly: true }
+      - { name: url, type: string, readonly: true }
+      - { name: delivery, label: "Delivery phone", type: string }
+      - { name: tagline, type: string }
+      - { name: heroVideo, label: "Home ki badi video (mp4 link ya /images/...)", type: string }
+      - { name: cateringNote, label: "Party/catering ki line", type: string }
+      - { name: facebook, type: string }
+      - { name: tiktok, type: string }
+      - { name: youtube, type: string }
+      - { name: instagram, type: string }
+      - { name: googleVerification, label: "Search Console code", type: string }
