@@ -1,0 +1,38 @@
+---
+layout: base.njk
+bg: contact
+permalink: /delivery/
+title: "Online Order - Delivery aur Takeaway | Desi Foods Karachi"
+description: "Desi Foods se online order karein: delivery ya takeaway chunein, phir apni branch (F.B Area ya North Nazimabad) chunein."
+---
+{% import "macros.njk" as m %}
+<h1>{{ m.t("Online Order","آن لائن آرڈر","Online Order") }}</h1>
+<section id="s1">
+<p>{{ m.t("Pehle chunein:","پہلے چنیں:","Choose first:") }}</p>
+<div class="grid">
+<button type="button" class="card" data-type="delivery"><h2>🛵 Delivery</h2><p>{{ m.t("Ghar tak","گھر تک","To your home") }}</p></button>
+<button type="button" class="card" data-type="takeaway"><h2>🥡 Takeaway</h2><p>{{ m.t("Khud le jayein","خود لے جائیں","Pick up yourself") }}</p></button>
+</div>
+</section>
+<section id="s2" hidden>
+<p><button type="button" id="back" class="btn">←</button> <strong id="tl"></strong></p>
+<p>{{ m.t("Branch chunein:","برانچ چنیں:","Choose branch:") }}</p>
+<div class="grid">
+<a class="card" data-branch="north" href="{{ site.orderNorth }}"><h2>North Nazimabad</h2><p>{{ m.t("Poora menu","پورا مینو","Full menu") }}</p></a>
+<a class="card" data-branch="fb" href="{{ site.orderFb }}"><h2>F.B Area</h2><p>{{ m.t("Sirf pulao aur biryani","صرف پلاؤ اور بریانی","Pulao and biryani only") }}</p></a>
+</div>
+<p id="off" hidden>{{ m.t("Online order abhi band hai. Order ke liye call ya WhatsApp karein:","آن لائن آرڈر ابھی بند ہے۔ کال یا واٹس ایپ کریں:","Online ordering is closed right now. Call or WhatsApp:") }} <a class="btn" href="tel:{{ site.delivery | tel }}">📞 {{ site.delivery }}</a></p>
+</section>
+<script>
+(function(){
+var s1=document.getElementById('s1'),s2=document.getElementById('s2'),tl=document.getElementById('tl'),off=document.getElementById('off'),type='';
+document.querySelectorAll('[data-type]').forEach(function(b){b.addEventListener('click',function(){
+type=b.getAttribute('data-type');tl.textContent=type==='delivery'?'Delivery':'Takeaway';
+var any=false;
+s2.querySelectorAll('[data-branch]').forEach(function(a){
+var base=a.getAttribute('data-base');if(base===null){base=a.getAttribute('href')||'';a.setAttribute('data-base',base)}
+if(base){a.href=base+(base.indexOf('?')<0?'?':'&')+'type='+type;a.style.display='';any=true}else{a.removeAttribute('href');a.style.display='none'}});
+off.hidden=any;s1.hidden=true;s2.hidden=false;window.scrollTo(0,0)})});
+document.getElementById('back').addEventListener('click',function(){s2.hidden=true;s1.hidden=false});
+})();
+</script>
