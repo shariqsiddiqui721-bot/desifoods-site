@@ -1,0 +1,74 @@
+{
+ "list": [
+  {
+   "name": "Dumba Rosh Value Platter",
+   "items": "Dumba Pulao, Dumba Rosh, Raita / Salad, 2 Naan, Gulab Jamun",
+   "price": "2250"
+  },
+  {
+   "name": "Dumba Karahi Value Platter",
+   "items": "Dumba Karahi, Dumba Pulao, Raita / Salad, 2 Naan, Gulab Jamun",
+   "price": "2250"
+  },
+  {
+   "name": "Chicken & Prawn Special Platter",
+   "items": "Chicken Biryani, Chicken Prawn Karahi, Chicken Cheese Handi, Raita / Salad, 2 Naan, 2 Chapati, Gulab Jamun",
+   "price": "2300"
+  },
+  {
+   "name": "Chicken Classic Platter",
+   "items": "Chicken Biryani, Chicken Karahi, Chicken Handi, Chicken Reshmi Kabab, Raita / Salad, 3 Naan, 3 Chapati, Gulab Jamun",
+   "price": "2500"
+  },
+  {
+   "name": "Dumba & Kunna Special Platter",
+   "items": "Dumba Pulao, Chicken Cheese Handi, Mutton Kunna, Raita / Salad, 2 Naan, 2 Chapati, Gulab Jamun",
+   "price": "2500"
+  },
+  {
+   "name": "Dumba Royal Platter",
+   "items": "Dumba Pulao, Dumba Karahi, Dumba Rosh, Dumba Kabab, Dumba Chakki Seekh, Raita / Salad, Naan & Chapati",
+   "price": "4500"
+  },
+  {
+   "name": "BBQ & Mutton Special Platter",
+   "items": "Chicken Karahi, Chicken Cheese Handi, Mutton Balti Gosht, Mutton Kunna, Chicken Bihari Tikka, Special Gola Kabab, Raita / Salad, 5 Naan, 5 Chapati, Gulab Jamun",
+   "price": "4500"
+  },
+  {
+   "name": "Mega Feast Platter",
+   "items": "Dumba Pulao, Prawn Biryani, Chicken Biryani, Mutton Balti Gosht, Prawn Karahi, Chicken Karahi, Paneer Handi, Raita / Salad, 2 Naan, 3 Garlic Naan, 3 Chapati, Gulab Jamun",
+   "price": "5500"
+  },
+  {
+   "name": "BBQ Special Platter",
+   "items": "Beef Bihari Boti, Beef Seekh Kabab, Chicken Reshmi Kabab, Chicken Malai Boti, Chicken Bihari Boti, Rice",
+   "price": "3500"
+  },
+  {
+   "name": "Chicken Platter",
+   "items": "Chicken Karahi, Chicken Cheese Handi, Chicken Karahi Qeema, Chicken Biryani, Raita / Salad, 3 Gulab Jamun",
+   "price": "2000"
+  },
+  {
+   "name": "Tagra Platter",
+   "items": "Dumba Namkeen Rosh, Prawn Karahi, Chicken Cheese Handi, Chicken Karahi, Mutton Karahi, 5 Naan, 5 Chapati, Raita / Salad, Gulab Jamun",
+   "price": "4000"
+  },
+  {
+   "name": "Panjmail Tikka Platter",
+   "items": "Chicken Bihari Tikka, Chicken Afghani Tikka, Chicken Malai Tikka, Chicken Cheese Tikka, Chicken Shahi Tikka, Rice, 1 Pori Paratha, 2 Chapati, Chatni / Salad, Gulab Jamun",
+   "price": "2500"
+  },
+  {
+   "name": "Desi BBQ Tikka Platter",
+   "items": "Chicken Malai Tikka, Chicken Bihari Tikka, Chicken Malai Boti, Chicken Bihari Boti, Chicken Peanut Kabab, Chicken Cheese Kabab, Rice, 1 Pori Paratha, 2 Chapati, Gulab Jamun, Chatni / Salad",
+   "price": "2500"
+  },
+  {
+   "name": "Desi ka Sab Se Special Bara Platter",
+   "items": "Dumba Namkeen Karahi (Half), Pizza Handi (Half), Dumba Namkeen Rosh, Desi Prawn Karahi (Half), Dumba Chakki Pulao (1 Kg), Beef Bihari Kabab, Chicken Malai Boti, 5 Garlic Naan, 5 Rumali Chapati, 2 Pori Paratha, 2 Bowl Raita, 2 Green Salad, 12 Gulab Jamun",
+   "price": "12000"
+  }
+ ]
+}

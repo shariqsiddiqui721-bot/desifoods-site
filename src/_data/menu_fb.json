@@ -1,0 +1,34 @@
+{
+ "categories": [
+  {
+   "name": "Pulao aur Biryani",
+   "ur": "پلاؤ اور بریانی",
+   "items": [
+    {
+     "name": "Dumba Chakki Pulao",
+     "ur": "دنبہ چکی پلاؤ",
+     "price": "Half Kg 1000 / 1 Kg 2000",
+     "theme": "dumba"
+    },
+    {
+     "name": "Spicy Prawn Biryani",
+     "ur": "اسپائسی پران بریانی",
+     "price": "Half Kg 700 / 1 Kg 1400",
+     "theme": "prawn"
+    },
+    {
+     "name": "Chicken Biryani",
+     "ur": "چکن بریانی",
+     "price": "Half Kg 350 / 1 Kg 700",
+     "theme": "chicken"
+    },
+    {
+     "name": "Beef Nalli Guda Pulao",
+     "ur": "بیف نلی گودا پلاؤ",
+     "price": "1 Kg 1000",
+     "theme": "beef"
+    }
+   ]
+  }
+ ]
+}

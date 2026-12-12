@@ -1,0 +1,28 @@
+{
+ "list": [
+  {
+   "slug": "fb-area",
+   "name": "F.B Area",
+   "street": "Shop 53, Abdullah Centre, Block 16, Rashid Minhas Road, F.B Area",
+   "near": "Lucky One ke qareeb",
+   "phone": "0313-2260162",
+   "opens": "12:00",
+   "closes": "01:00",
+   "hoursText": "Dopahar 12 se raat 1 baje tak",
+   "map": "",
+   "menu": "fb"
+  },
+  {
+   "slug": "north-nazimabad",
+   "name": "North Nazimabad",
+   "street": "D-8, Block A, North Nazimabad",
+   "near": "",
+   "phone": "0327-2922260",
+   "opens": "",
+   "closes": "",
+   "hoursText": "",
+   "map": "",
+   "menu": "north"
+  }
+ ]
+}

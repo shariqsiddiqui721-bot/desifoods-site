@@ -1,0 +1,370 @@
+{
+ "categories": [
+  {
+   "name": "Desi Special",
+   "ur": "دیسی اسپیشل",
+   "items": [
+    {
+     "name": "Dumba Chakki Pulao",
+     "ur": "دنبہ چکی پلاؤ",
+     "price": "Half Kg 1000 / 1 Kg 2000",
+     "theme": "dumba"
+    },
+    {
+     "name": "Namak Mandi ki Namkeen Dumba Chakki Karahi",
+     "ur": "نمک منڈی کی نمکین دنبہ چکی کڑاہی",
+     "price": "Half 2200 / Full 4400",
+     "theme": "dumba"
+    },
+    {
+     "name": "Dumba Namkeen Rosh",
+     "ur": "دنبہ نمکین روش",
+     "price": "1400",
+     "theme": "dumba"
+    },
+    {
+     "name": "Dumba Dam Pukh",
+     "ur": "دنبہ دم پخت",
+     "price": "1400",
+     "theme": "dumba"
+    },
+    {
+     "name": "Dumba Yakhni Soup",
+     "ur": "دنبہ یخنی سوپ",
+     "price": "200",
+     "theme": "dumba"
+    },
+    {
+     "name": "Spicy Prawn Biryani",
+     "ur": "اسپائسی پران بریانی",
+     "price": "Half Kg 700 / 1 Kg 1400",
+     "theme": "prawn"
+    },
+    {
+     "name": "Beef Bihari Special",
+     "ur": "بیف بہاری اسپیشل",
+     "price": "800",
+     "theme": "beef"
+    }
+   ]
+  },
+  {
+   "name": "Pulao aur Biryani",
+   "ur": "پلاؤ اور بریانی",
+   "items": [
+    {
+     "name": "Chicken Biryani",
+     "ur": "چکن بریانی",
+     "price": "Half Kg 350 / 1 Kg 700",
+     "theme": "chicken"
+    },
+    {
+     "name": "Camel Biryani (Plate)",
+     "ur": "اونٹ بریانی (پلیٹ)",
+     "price": "800",
+     "theme": "camel"
+    },
+    {
+     "name": "Camel Biryani (Mini Deg)",
+     "ur": "اونٹ بریانی (منی دیگ)",
+     "price": "4200",
+     "theme": "camel"
+    }
+   ]
+  },
+  {
+   "name": "Karahi",
+   "ur": "کڑاہی",
+   "items": [
+    {
+     "name": "Chicken Shahi Karahi",
+     "ur": "چکن شاہی کڑاہی",
+     "price": "Half 1200 / Full 2400",
+     "theme": "chicken"
+    },
+    {
+     "name": "Chicken Boneless Karahi",
+     "ur": "چکن بون لیس کڑاہی",
+     "price": "Half 1400 / Full 2600",
+     "theme": "chicken"
+    },
+    {
+     "name": "Chicken White Karahi",
+     "ur": "چکن وائٹ کڑاہی",
+     "price": "Half 1300 / Full 2500",
+     "theme": "chicken"
+    },
+    {
+     "name": "Chicken Balochi Tikka Karahi",
+     "ur": "چکن بلوچی تکہ کڑاہی",
+     "price": "Half 1200 / Full 2400",
+     "theme": "chicken"
+    },
+    {
+     "name": "Desi Ghee Chicken Karahi",
+     "ur": "دیسی گھی چکن کڑاہی",
+     "price": "Half 1200 / Full 2400",
+     "theme": "chicken"
+    },
+    {
+     "name": "Desi Ghee Chicken White Karahi",
+     "ur": "دیسی گھی چکن وائٹ کڑاہی",
+     "price": "Half 1300 / Full 2600",
+     "theme": "chicken"
+    },
+    {
+     "name": "Mutton Karahi",
+     "ur": "مٹن کڑاہی",
+     "price": "Half 2200 / Full 4400",
+     "theme": "mutton"
+    },
+    {
+     "name": "Mutton White Karahi",
+     "ur": "مٹن وائٹ کڑاہی",
+     "price": "Half 2300 / Full 4600",
+     "theme": "mutton"
+    },
+    {
+     "name": "Mutton Balti Gosht",
+     "ur": "مٹن بالٹی گوشت",
+     "price": "Half 2200 / Full 4400",
+     "theme": "mutton"
+    },
+    {
+     "name": "Dumba Chakki Karahi",
+     "ur": "دنبہ چکی کڑاہی",
+     "price": "Half 2200 / Full 4400",
+     "theme": "dumba"
+    },
+    {
+     "name": "Prawn Karahi",
+     "ur": "پران کڑاہی",
+     "price": "Half 1800 / Full 3600",
+     "theme": "prawn"
+    },
+    {
+     "name": "Camel Karahi",
+     "ur": "اونٹ کڑاہی",
+     "price": "Quarter 1200 / Half 2000 / Full 4000",
+     "theme": "camel"
+    },
+    {
+     "name": "Mutton Kunna",
+     "ur": "مٹن کنہ",
+     "price": "700",
+     "theme": "mutton"
+    },
+    {
+     "name": "Camel Qorma (Mini Deg)",
+     "ur": "اونٹ قورمہ (منی دیگ)",
+     "price": "4000",
+     "theme": "camel"
+    }
+   ]
+  },
+  {
+   "name": "Handi",
+   "ur": "ہانڈی",
+   "items": [
+    {
+     "name": "Chicken Cheese Handi",
+     "ur": "چکن چیز ہانڈی",
+     "price": "Half 1300 / Full 2600",
+     "theme": "chicken"
+    },
+    {
+     "name": "Chicken Makhni Handi",
+     "ur": "چکن مکھنی ہانڈی",
+     "price": "Half 1200 / Full 2400",
+     "theme": "chicken"
+    },
+    {
+     "name": "Chicken Reshmi Handi",
+     "ur": "چکن ریشمی ہانڈی",
+     "price": "Half 1500 / Full 3000",
+     "theme": "chicken"
+    }
+   ]
+  },
+  {
+   "name": "BBQ",
+   "ur": "بار بی کیو",
+   "items": [
+    {
+     "name": "Afghani Boti",
+     "ur": "افغانی بوٹی",
+     "price": "6 Pcs 700 / 12 Pcs 1400",
+     "theme": "bbq"
+    },
+    {
+     "name": "Camel Tikka Boti",
+     "ur": "اونٹ تکہ بوٹی",
+     "price": "6 Pcs 800 / 12 Pcs 1600",
+     "theme": "camel"
+    },
+    {
+     "name": "Camel Kabab (Plate)",
+     "ur": "اونٹ کباب (پلیٹ)",
+     "price": "800",
+     "theme": "camel"
+    },
+    {
+     "name": "Prawn Tikka Seekh",
+     "ur": "پران تکہ سیخ",
+     "price": "6 Pcs 900 / 12 Pcs 1800",
+     "theme": "prawn"
+    },
+    {
+     "name": "Dumba Chakki Seekh",
+     "ur": "دنبہ چکی سیخ",
+     "price": "300",
+     "theme": "dumba"
+    },
+    {
+     "name": "Batair BBQ Malai/Bihari",
+     "ur": "بٹیر ملائی / بہاری",
+     "price": "300",
+     "theme": "bbq"
+    },
+    {
+     "name": "Beef Bihari Kabab",
+     "ur": "بیف بہاری کباب",
+     "price": "900",
+     "theme": "beef"
+    },
+    {
+     "name": "Beef Bihari Boti",
+     "ur": "بیف بہاری بوٹی",
+     "price": "800",
+     "theme": "beef"
+    },
+    {
+     "name": "Beef Seekh Kabab",
+     "ur": "بیف سیخ کباب",
+     "price": "700",
+     "theme": "beef"
+    },
+    {
+     "name": "Chicken Reshmi Cheese Kabab",
+     "ur": "چکن ریشمی چیز کباب",
+     "price": "800",
+     "theme": "bbq"
+    },
+    {
+     "name": "Chicken Malai Boti",
+     "ur": "چکن ملائی بوٹی",
+     "price": "800",
+     "theme": "bbq"
+    },
+    {
+     "name": "Chicken Peanut Kabab",
+     "ur": "چکن پینٹ کباب",
+     "price": "900",
+     "theme": "bbq"
+    },
+    {
+     "name": "Chicken Bihari Boti",
+     "ur": "چکن بہاری بوٹی",
+     "price": "800",
+     "theme": "bbq"
+    },
+    {
+     "name": "Chicken Tikka Leg / Chest",
+     "ur": "چکن تکہ لیگ / چیسٹ",
+     "price": "500 / 600",
+     "theme": "bbq"
+    },
+    {
+     "name": "Nali Goda Seekh Kabab",
+     "ur": "نلی گودا سیخ کباب",
+     "price": "900",
+     "theme": "beef"
+    },
+    {
+     "name": "Nalli Goda Kabab Fry",
+     "ur": "نلی گودا کباب فرائی",
+     "price": "1100",
+     "theme": "beef"
+    }
+   ]
+  },
+  {
+   "name": "Naan, Meetha aur Drinks",
+   "ur": "نان، میٹھا اور مشروبات",
+   "items": [
+    {
+     "name": "Plain Naan",
+     "ur": "سادہ نان",
+     "price": "40",
+     "theme": "naan"
+    },
+    {
+     "name": "Chapati",
+     "ur": "چپاتی",
+     "price": "30",
+     "theme": "naan"
+    },
+    {
+     "name": "Roghni Naan",
+     "ur": "روغنی نان",
+     "price": "100",
+     "theme": "naan"
+    },
+    {
+     "name": "Garlic Naan",
+     "ur": "گارلک نان",
+     "price": "100",
+     "theme": "naan"
+    },
+    {
+     "name": "Pori Paratha",
+     "ur": "پوری پراٹھا",
+     "price": "140",
+     "theme": "naan"
+    },
+    {
+     "name": "Raita",
+     "ur": "رائتہ",
+     "price": "100",
+     "theme": "drink"
+    },
+    {
+     "name": "Salad",
+     "ur": "سلاد",
+     "price": "100",
+     "theme": "drink"
+    },
+    {
+     "name": "Gulab Jamun",
+     "ur": "گلاب جامن",
+     "price": "250",
+     "theme": "sweet"
+    },
+    {
+     "name": "Can",
+     "ur": "کین",
+     "price": "130",
+     "theme": "drink"
+    },
+    {
+     "name": "Disposable Cold Drink",
+     "ur": "ڈسپوزیبل کولڈ ڈرنک",
+     "price": "110",
+     "theme": "drink"
+    },
+    {
+     "name": "Small Water",
+     "ur": "چھوٹا پانی",
+     "price": "100",
+     "theme": "drink"
+    },
+    {
+     "name": "Large Water",
+     "ur": "بڑا پانی",
+     "price": "150",
+     "theme": "drink"
+    }
+   ]
+  }
+ ]
+}
