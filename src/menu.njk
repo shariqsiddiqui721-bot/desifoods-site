@@ -1,0 +1,21 @@
+---
+layout: base.njk
+bg: menu
+permalink: /menu/
+title: "Menu aur Rates | Desi Foods Karachi - North Nazimabad aur F.B Area"
+description: "Desi Foods menu: Dumba Pulao, Rosh, Chicken aur Mutton Karahi, Handi, BBQ, Camel, Prawn aur 14 platters ke rates."
+---
+{% import "macros.njk" as m %}
+<h1>{{ m.t("Desi Foods Menu","دیسی فوڈز مینو","Desi Foods Menu") }}</h1>
+<p class="muted">{{ m.t("Rates rupees mein. Order se pehle phone par confirm kar lein.","قیمتیں روپے میں۔ آرڈر سے پہلے فون پر تصدیق کر لیں۔","Prices in rupees. Please confirm by phone before ordering.") }}</p>
+<div class="tabs"><a href="#north" data-tab="north">North Nazimabad</a><a href="#fb" data-tab="fb">F.B Area</a></div>
+<div class="tabpanel" id="north">
+<h2 class="branchname">North Nazimabad</h2>
+{% for c in menu_north.categories %}<h3 class="cat">{{ m.t(c.name, c.ur or c.name, c.name) }}</h3>{{ m.items(c.items) }}{% endfor %}
+<h3 class="cat">{{ m.t("Special Platters","اسپیشل پلیٹرز","Special Platters") }}</h3>
+<div class="grid">{% for p in platters.list %}<div class="card platter item" data-snd="sweet"><h4>Platter {{ loop.index }} · {{ p.name }}</h4><p>{{ p.items }}</p><b>Rs {{ p.price }}</b></div>{% endfor %}</div>
+</div>
+<div class="tabpanel" id="fb">
+<h2 class="branchname">F.B Area</h2>
+{% for c in menu_fb.categories %}<h3 class="cat">{{ m.t(c.name, c.ur or c.name, c.name) }}</h3>{{ m.items(c.items) }}{% endfor %}
+</div>

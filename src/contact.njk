@@ -1,0 +1,11 @@
+---
+layout: base.njk
+bg: contact
+permalink: /contact/
+title: "Contact aur Delivery | Desi Foods Karachi"
+description: "Desi Foods delivery 0300-2926900. F.B Area aur North Nazimabad branch ke phone aur address."
+---
+{% import "macros.njk" as m %}
+<h1>{{ m.t("Rabta karein","رابطہ کریں","Contact us") }}</h1>
+<p><a class="btn" href="tel:{{ site.delivery | tel }}">Delivery: {{ site.delivery }}</a></p>
+<div class="grid">{% for b in branches.list %}<div class="card"><h2>{{ b.name }}</h2><p>{{ b.street }}, Karachi</p><p><a href="tel:{{ b.phone | tel }}">{{ b.phone }}</a></p><p><a href="/{{ b.slug }}/">{{ m.t("Map aur menu","میپ اور مینو","Map and menu") }}</a></p></div>{% endfor %}</div>

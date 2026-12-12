@@ -1,0 +1,9 @@
+---
+layout: base.njk
+bg: blog
+permalink: /blog/
+title: "Blog | Desi Foods Karachi"
+description: "Desi Foods ki khabrein, naye items, offers aur khane ki kahaniyan."
+---
+<h1>Blog</h1>
+<div class="grid">{% for p in collections.posts %}<a class="card" href="{{ p.url }}"><h3>{{ p.data.title }}</h3><p class="muted">{{ p.date | niceDate }}</p><p>{{ p.data.description }}</p></a>{% else %}<p>Jald nayi posts.</p>{% endfor %}</div>

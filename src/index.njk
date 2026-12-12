@@ -1,0 +1,19 @@
+---
+layout: base.njk
+bg: home
+title: "Desi Foods Karachi | Dumba Pulao, Karahi, BBQ - F.B Area aur North Nazimabad"
+description: "Desi Foods Karachi: Dumba Chakki Pulao, Namkeen Rosh, Karahi aur BBQ. F.B Area aur North Nazimabad. Home delivery 0300-2926900."
+---
+{% import "macros.njk" as m %}
+<section class="vhero">{% if site.heroVideo %}<video autoplay muted loop playsinline poster="{{ site.heroPoster }}" src="{{ site.heroVideo }}"></video>{% else %}<img src="{{ site.heroPoster }}" alt="Dumba Pulao Desi Foods">{% endif %}
+<div class="vtxt"><h1>{{ m.t("Karachi ka Dumba Pulao","کراچی کا دنبہ پلاؤ","Karachi's Dumba Pulao") }}</h1><a class="btn" href="tel:{{ site.delivery | tel }}">{{ m.t("Order karein","آرڈر کریں","Order now") }}</a></div></section>
+<p class="neon">{{ m.t("Dumba nahi to kya khaya","دنبہ نہیں تو کیا کھایا","No Dumba, No Life") }}</p>
+<p class="lead center">Half Kg Rs 1000 · 1 Kg Rs 2000</p>
+{% include "pulao.njk" %}
+<h2>{{ m.t("Hamari 6 khaas dishes","ہماری 6 خاص ڈشیں","Our 6 signature dishes") }}</h2>
+<div class="grid sig">{% for s in [["pulao","Dumba Chakki Pulao","دنبہ چکی پلاؤ","Apni charbi mein pakta"],["karahi","Mutton Karahi","مٹن کڑاہی","Tez aanch, asli zaiqa"],["white","Chicken White Karahi","چکن وائٹ کڑاہی","Creamy aur narm"],["prawn","Prawn Karahi","پران کڑاہی","Taaza jhinga"],["biryani","Chicken Biryani","چکن بریانی","Garam aur khushboo daar"],["pulao","Dumba Namkeen Rosh","دنبہ نمکین روش","Namak aur dumba, bas"]] %}<a class="shot big" href="/menu/"><img src="/images/{{ s[0] }}.jpg" alt="{{ s[1] }}" loading="lazy" width="420" height="420"><span>{{ m.t(s[1], s[2], s[1]) }}<small>{{ s[3] }}</small></span></a>{% endfor %}</div>
+<section class="card story"><h2>{{ m.t("Hamari kahani","ہماری کہانی","Our story") }}</h2><p>{{ m.t("Desi Foods ka maqsad asli desi zaiqa hai: dumbe ki apni charbi, desi ghee aur sabr se pakka khana. Yeh kahani aap ki apni ho sakti hai, apni likh dein.","دیسی فوڈز کا مقصد اصلی دیسی ذائقہ ہے۔","Desi Foods is about real desi taste: dumba cooked in its own fat, desi ghee and patience.") }}</p></section>
+<section class="card party"><h2>{{ m.t("Party aur Catering","پارٹی اور کیٹرنگ","Parties and Catering") }}</h2><p>{{ site.cateringNote }}</p><a class="btn" href="https://wa.me/{{ site.delivery | tel | replace('+','') }}?text={{ 'Party / catering ke liye rate chahiye' | enc }}">{{ m.t("WhatsApp par booking","واٹس ایپ پر بکنگ","Book on WhatsApp") }}</a></section>
+<h2>{{ m.t("Hamari branches","ہماری برانچیں","Our branches") }}</h2>
+<div class="grid">{% for b in branches.list %}<a class="card" href="/{{ b.slug }}/"><h3>{{ b.name }}</h3><p>{{ b.street }}</p></a>{% endfor %}</div>
+{% if collections.posts.length %}<h2>Blog</h2><div class="grid">{% for p in collections.posts %}{% if loop.index <= 2 %}<a class="card" href="{{ p.url }}"><h3>{{ p.data.title }}</h3><p>{{ p.data.description }}</p></a>{% endif %}{% endfor %}</div>{% endif %}

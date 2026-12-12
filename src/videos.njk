@@ -1,0 +1,11 @@
+---
+layout: base.njk
+bg: videos
+permalink: /videos/
+title: "Videos | Desi Foods Karachi"
+description: "Desi Foods ki short videos: Dumba Pulao, Rosh, BBQ aur kitchen ke manazir."
+---
+{% import "macros.njk" as m %}
+<h1>{{ m.t("Videos","ویڈیوز","Videos") }}</h1>
+<div class="grid">{% for v in videos.list %}{% set id = v.url | ytid %}{% if id %}<div class="card"><iframe class="{{ 'short' if '/shorts/' in v.url else 'wide' }}" title="{{ v.title }}" loading="lazy" allowfullscreen src="https://www.youtube-nocookie.com/embed/{{ id }}"></iframe><h3>{{ v.title }}</h3></div>{% endif %}{% else %}<p class="card">{{ m.t("Videos jald aa rahi hain.","ویڈیوز جلد آ رہی ہیں۔","Videos coming soon.") }}</p>{% endfor %}</div>
+{% if site.youtube %}<p><a class="btn" href="{{ site.youtube }}">YouTube channel</a></p>{% endif %}
