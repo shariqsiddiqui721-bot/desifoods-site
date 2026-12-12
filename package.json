@@ -1,0 +1,1 @@
+{"name":"desifoods-online","private":true,"type":"module","scripts":{"build":"eleventy","start":"eleventy --serve"},"devDependencies":{"@11ty/eleventy":"^3.1.2"}}
