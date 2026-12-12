@@ -1,0 +1,16 @@
+---
+layout: base.njk
+---
+{% import "macros.njk" as m %}{% set b = branches.list[branch] %}{% set menu = menu_fb if b.menu == "fb" else menu_north %}
+<h1>{{ heading }}</h1>
+<p class="lead">{{ m.t(intro, introUr, introEn) }}</p>
+<div class="card">
+<p>📍 {{ b.street }}, Karachi{% if b.near %} ({{ b.near }}){% endif %}</p>
+<p>📞 <a href="tel:{{ b.phone | tel }}">{{ b.phone }}</a> · Delivery <a href="tel:{{ site.delivery | tel }}">{{ site.delivery }}</a></p>
+{% if b.hoursText %}<p>🕛 {{ b.hoursText }}</p>{% endif %}
+<p><a class="btn" href="{{ b.map or ('https://www.google.com/maps/search/?api=1&query=' + (('Desi Foods ' + b.street + ' Karachi') | enc)) }}" rel="noopener">{{ m.t("Google Maps par rasta","گوگل میپ پر راستہ","Directions on Google Maps") }}</a></p>
+</div>
+<h2>{{ b.name }} {{ m.t("ka menu","کا مینو","menu") }}</h2>
+{% for c in menu.categories %}{% if b.menu == "fb" or loop.index == 1 %}{{ m.items(c.items) }}{% endif %}{% endfor %}
+{% if b.menu != "fb" %}<p><a class="btn" href="/menu/#north">{{ m.t("Poora menu aur platters","مکمل مینو اور پلیٹرز","Full menu and platters") }}</a></p>{% endif %}
+<iframe class="map" title="Desi Foods {{ b.name }} map" loading="lazy" src="https://maps.google.com/maps?q={{ (b.street + ', Karachi') | enc }}&output=embed"></iframe>

@@ -1,0 +1,2 @@
+{% macro t(ro, ur, en) %}<span class="L ro">{{ ro }}</span><span class="L ur" lang="ur" dir="rtl">{{ ur }}</span><span class="L en" lang="en">{{ en }}</span>{% endmacro %}
+{% macro items(list) %}<ul class="menu">{% for i in list %}<li class="item th-{{ i.theme or 'bbq' }}" data-snd="{{ i.theme or 'bbq' }}"><span class="nm">{{ t(i.name, i.ur or i.name, i.name) }}</span><b>Rs {{ i.price }}</b>{% if i.video %}<a class="play" href="{{ i.video }}" rel="noopener" target="_blank">▶ Video</a>{% endif %}</li>{% endfor %}</ul>{% endmacro %}

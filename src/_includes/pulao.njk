@@ -1,0 +1,9 @@
+<section class="pulao" aria-label="Dumba Pulao">
+<div class="pwrap"><div class="stage">
+{% for h in [[10,"Lamb Meat","دنبے کا گوشت"],[226,"Basmati Rice","باسمتی چاول"],[412,"Masale","مصالحے"]] %}<div class="plab" style="top:{{ h[0] }}px"><b>{{ h[1] }}</b><i></i><span lang="ur" dir="rtl">{{ h[2] }}</span></div>{% endfor %}
+<div class="psub"><span style="width:130px">Aloo Bukhara</span><span style="width:100px">Hari Mirch</span><span style="width:120px">Saabit Masale</span></div>
+{% for b in pulao.bits %}<div class="bit" style="left:{{ b.x }}px;top:{{ b.y }}px;width:{{ b.w }}px;--tx:{{ b.tx }}px;--ty:{{ b.ty }}px;--r:{{ b.r }}deg;--d:{{ b.d }}s"><img src="/images/p/{{ b.k }}.webp" alt="" style="--f:{{ b.f }}s"></div>{% endfor %}
+<button class="bowl" type="button" aria-label="Dumba Pulao kholein"><i class="steam"></i><i class="steam"></i><i class="steam"></i><img src="/images/p/bowl.webp" alt="Dumba Chakki Pulao - Desi Foods Karachi" width="760"></button>
+</div></div>
+<button class="btn pbtn" type="button" aria-pressed="false"><span class="off">{{ m.t("Pulao par click karein","پلاؤ پر کلک کریں","Tap the pulao") }}</span><span class="on">{{ m.t("Wapas jorein","واپس جوڑیں","Put it back") }}</span></button>
+</section>

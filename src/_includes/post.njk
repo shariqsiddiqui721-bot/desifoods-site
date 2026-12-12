@@ -1,0 +1,13 @@
+---
+layout: base.njk
+bg: blog
+---
+<article>
+<h1>{{ title }}</h1>
+<p class="muted">{{ page.date | niceDate }}</p>
+{% if image %}<img src="{{ image }}" alt="{{ title }}">{% endif %}
+{{ content | safe }}
+{% set v = video | ytid %}{% if v %}<iframe title="{{ title }}" loading="lazy" allowfullscreen src="https://www.youtube-nocookie.com/embed/{{ v }}"></iframe>{% endif %}
+</article>
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"BlogPosting","headline":title,"datePublished":page.date | isoDate,"image":(image or '/images/og.png') | abs(site.url),"author":{"@type":"Organization","name":"Desi Foods"},"mainEntityOfPage":page.url | abs(site.url)} | jsonld | safe }}</script>
+<p><a class="btn" href="tel:{{ site.delivery | tel }}">Order karein: {{ site.delivery }}</a></p>
