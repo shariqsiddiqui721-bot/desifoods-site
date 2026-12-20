@@ -1,5 +1,5 @@
 export default function (c) {
-  c.addPassthroughCopy({ "src/images": "images", "src/style.css": "style.css", "src/_headers": "_headers", "src/app.js": "app.js" });
+  c.addPassthroughCopy({ "src/images": "images", "src/style.css": "style.css", "src/_headers": "_headers", "src/app.js": "app.js", "src/home-refresh.css": "home-refresh.css", "src/home-refresh.js": "home-refresh.js" });
   c.addCollection("posts", (api) => api.getFilteredByGlob("src/posts/*.md").sort((a, b) => b.date - a.date));
   c.addFilter("ytid", (u = "") => (String(u).match(/(?:v=|youtu\.be\/|shorts\/|embed\/|live\/)([\w-]{11})/) || [])[1] || "");
   c.addFilter("isoDate", (d) => new Date(d).toISOString().slice(0, 10));
