@@ -1,0 +1,28 @@
+{% import "macros.njk" as m %}<!doctype html>
+<html lang="ur-Latn" data-lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="canonical" href="{{ page.url | abs(site.url) }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ page.url | abs(site.url) }}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{ (image or '/images/og.png') | abs(site.url) }}">
+<meta name="twitter:card" content="summary_large_image">
+{% if site.googleVerification %}<meta name="google-site-verification" content="{{ site.googleVerification }}">{% endif %}
+<link rel="icon" href="/images/icon.png"><meta name="theme-color" content="#721a32">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800;900&family=Noto+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/home-refresh.css">
+{% for b in branches.list %}<script type="application/ld+json">{{ {
+ "@context":"https://schema.org","@type":"Restaurant","@id": (("/" + b.slug + "/") | abs(site.url)) + "#restaurant",
+ "name":"Desi Foods " + b.name,"url":("/" + b.slug + "/") | abs(site.url),"telephone":b.phone | tel,
+ "image":"/images/og.png" | abs(site.url),"menu":(("/menu/" | abs(site.url)) + "#" + b.menu),"servesCuisine":(["Pakistani","Pulao","Biryani"] if b.menu == "fb" else ["Pakistani","Pulao","Karahi","BBQ"]),"priceRange":("Rs 350 - 2000" if b.menu == "fb" else "Rs 30 - 12000"),
+ "address":{"@type":"PostalAddress","streetAddress":b.street,"addressLocality":"Karachi","addressCountry":"PK"},
+ "openingHoursSpecification": ([{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":b.opens,"closes":b.closes}] if b.opens else [])
+} | jsonld | safe }}</script>
+{% endfor %}
+</head>
+<body>{{ content | safe }}<script src="/home-refresh.js" defer></script></body></html>
